@@ -41,13 +41,13 @@ export default function Resume() {
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 w-full max-w-md">
-                <a href="/resume.pdf" target="_blank" className="flex-1">
+                <a href="/cv_off_campus.pdf" target="_blank" className="flex-1">
                   <NeonButton variant="primary" glowColor="cyan" fullWidth>
                     <Download size={18} className="mr-2" />
                     Download PDF
                   </NeonButton>
                 </a>
-                <a href="/resume.pdf" target="_blank" className="flex-1">
+                <a href="/cv_off_campus.pdf" target="_blank" className="flex-1">
                   <NeonButton variant="outline" glowColor="purple" fullWidth>
                     <Eye size={18} className="mr-2" />
                     View Online

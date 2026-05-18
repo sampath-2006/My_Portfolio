@@ -9,6 +9,7 @@ export interface Project {
   liveUrl?: string;
   highlights: string[];
   image?: string;
+  imageUrl?: string;
 }
 
 export interface Skill {
@@ -44,6 +45,16 @@ export interface Certification {
   date: string;
   credentialUrl?: string;
   skills: string[];
+}
+
+export interface Contest {
+  id: string;
+  title: string;
+  platform: string;
+  description: string;
+  rank?: string;
+  githubUrl?: string;
+  link?: string;
 }
 
 export interface BlogPost {

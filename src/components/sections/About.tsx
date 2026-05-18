@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { GraduationCap, BrainCircuit, Terminal, Code2, Database } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { GlassCard } from "@/components/ui/GlassCard";
@@ -41,12 +42,14 @@ export default function About() {
         <motion.div variants={itemVariants} className="lg:col-span-1">
           <GlassCard glowColor="purple" borderGlow className="h-full flex flex-col">
             <div className="relative w-full aspect-square mb-6 rounded-xl overflow-hidden group">
-              {/* Fallback avatar if no image */}
-              <div className="absolute inset-0 bg-gradient-to-br from-neon-purple/20 to-neon-cyan/20 flex items-center justify-center border border-white/10 group-hover:border-neon-purple/50 transition-colors">
-                <Terminal size={64} className="text-neon-purple opacity-50 group-hover:scale-110 transition-transform duration-500" />
-              </div>
+              <Image 
+                src="/profile.jpg" 
+                alt={PERSONAL_INFO.name}
+                fill
+                className="object-cover group-hover:scale-105 transition-transform duration-500"
+              />
               
-              <div className="absolute inset-0 bg-gradient-to-t from-bg-primary via-transparent to-transparent opacity-60" />
+              <div className="absolute inset-0 bg-gradient-to-t from-bg-primary via-transparent to-transparent opacity-60 pointer-events-none" />
             </div>
 
             <h3 className="text-2xl font-bold text-white mb-2">{PERSONAL_INFO.name}</h3>

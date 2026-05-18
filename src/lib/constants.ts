@@ -1,11 +1,12 @@
-import { Project, Skill, Experience, Achievement, Certification, BlogPost, NavLink } from "@/types";
+import { Project, Skill, Experience, Achievement, Certification, BlogPost, NavLink, Contest } from "@/types";
 
 export const NAV_LINKS: NavLink[] = [
   { label: "Home", href: "#hero" },
   { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
   { label: "Experience", href: "#experience" },
+  { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
+  { label: "Contests", href: "#contests" },
   { label: "Achievements", href: "#achievements" },
   { label: "GitHub", href: "#github" },
   { label: "Certifications", href: "#certifications" },
@@ -41,7 +42,7 @@ export const PERSONAL_INFO = {
   stats: {
     projects: 10,
     skills: 20,
-    experience: 2,
+    experience: 3,
   },
 };
 
@@ -51,13 +52,15 @@ export const SKILLS: Skill[] = [
   { name: "Java", level: 78, category: "languages" },
   { name: "C++", level: 75, category: "languages" },
   { name: "SQL", level: 80, category: "languages" },
-  { name: "TypeScript", level: 72, category: "languages" },
+  { name: "TypeScript", level: 30, category: "languages" },
+  { name: "JavaScript", level: 35, category: "languages" },
+  { name: "CSS", level: 35, category: "languages" },
 
   // Frameworks
-  { name: "React", level: 82, category: "frameworks" },
-  { name: "Next.js", level: 78, category: "frameworks" },
+  { name: "React", level: 35, category: "frameworks" },
+  { name: "Next.js", level: 30, category: "frameworks" },
   { name: "Flask", level: 85, category: "frameworks" },
-  { name: "Tailwind CSS", level: 80, category: "frameworks" },
+  { name: "Tailwind CSS", level: 40, category: "frameworks" },
 
   // AI/ML
   { name: "Machine Learning", level: 90, category: "ai-ml" },
@@ -78,6 +81,21 @@ export const SKILLS: Skill[] = [
 ];
 
 export const EXPERIENCES: Experience[] = [
+  {
+    id: "vaidsys",
+    company: "Vaidsys Technology",
+    role: "Intern",
+    type: "Internship",
+    period: "May 2026 - Present",
+    description:
+      "Currently interning at Vaidsys Technology, contributing to software development and applying theoretical knowledge to real-world applications.",
+    highlights: [
+      "Software development and AI/ML integration",
+      "Collaborating on scalable applications",
+      "Building robust tech solutions",
+    ],
+    techStack: ["Python", "Machine Learning", "Software Development"],
+  },
   {
     id: "plasmid",
     company: "Plasmid",
@@ -130,6 +148,7 @@ export const PROJECTS: Project[] = [
       "Xception architecture",
       "Real-time detection capability",
     ],
+    imageUrl: "/projects/deepfake.png",
   },
   {
     id: "agricultural-platform",
@@ -147,6 +166,7 @@ export const PROJECTS: Project[] = [
       "Fertilizer prediction",
       "Real-time crop prices",
     ],
+    imageUrl: "/projects/agriculture.png",
   },
   {
     id: "customer-churn",
@@ -164,6 +184,7 @@ export const PROJECTS: Project[] = [
       "Full CI/CD pipeline",
       "Git/GitHub integration",
     ],
+    imageUrl: "/projects/churn.png",
   },
   {
     id: "smart-surveillance",
@@ -179,6 +200,7 @@ export const PROJECTS: Project[] = [
       "Video stream processing",
       "Alert system",
     ],
+    imageUrl: "/projects/surveillance.png",
   },
   {
     id: "nlp-text-classification",
@@ -194,6 +216,7 @@ export const PROJECTS: Project[] = [
       "Multi-class classification",
       "Performance benchmarking",
     ],
+    imageUrl: "/projects/nlp.png",
   },
   {
     id: "ai-chatbot",
@@ -209,6 +232,7 @@ export const PROJECTS: Project[] = [
       "RESTful API backend",
       "Conversation memory",
     ],
+    imageUrl: "/projects/chatbot.png",
   },
 ];
 
@@ -225,9 +249,9 @@ export const ACHIEVEMENTS: Achievement[] = [
     id: "ml-internships",
     title: "ML Internship Excellence",
     description:
-      "Successfully completed ML/DL internships at Plasmid and Ediglobe, building real-world AI solutions.",
+      "Successfully completed ML/DL internships at Plasmid, Ediglobe, and currently at Vaidsys, building real-world AI solutions.",
     icon: "briefcase",
-    metric: "2",
+    metric: "3",
   },
   {
     id: "academic-excellence",
@@ -269,6 +293,17 @@ export const CERTIFICATIONS: Certification[] = [
     date: "2024",
     skills: ["Python", "Pandas", "NumPy", "Data Analysis"],
   },
+];
+
+export const CONTESTS: Contest[] = [
+  {
+    id: "f1-pit-stop",
+    title: "F1 Pit Stop Prediction",
+    platform: "Kaggle",
+    description: "Developed highly accurate predictive models for Formula 1 pit stop strategies and race durations as part of a competitive data science challenge. Analyzed massive historical race datasets to optimize strategy predictions.",
+    rank: "Rank 432 (Score: 0.9503)",
+    githubUrl: "https://github.com/sampath-2006",
+  }
 ];
 
 export const BLOG_POSTS: BlogPost[] = [

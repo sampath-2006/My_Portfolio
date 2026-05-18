@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { Send, CheckCircle, AlertCircle, Mail, MapPin, Phone } from "lucide-react";
+import Image from "next/image";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { NeonButton } from "@/components/ui/NeonButton";
@@ -101,11 +102,16 @@ export default function Contact() {
               </div>
             </div>
             
-            {/* Abstract decorative graphic */}
-            <div className="mt-12 h-32 w-full rounded-xl bg-gradient-to-r from-neon-purple/10 via-neon-cyan/10 to-transparent border border-white/5 relative overflow-hidden">
-              <div className="absolute top-1/2 left-0 w-full h-px bg-gradient-to-r from-transparent via-neon-cyan/50 to-transparent shadow-[0_0_10px_#00f5ff]" />
-              <div className="absolute top-1/4 left-1/4 w-12 h-12 rounded-full border border-neon-purple/30 animate-ping" style={{ animationDuration: '3s' }} />
-              <div className="absolute bottom-1/4 right-1/4 w-8 h-8 rounded-full border border-neon-cyan/30 animate-ping" style={{ animationDuration: '2s', animationDelay: '1s' }} />
+            {/* Contact Image */}
+            <div className="mt-8 relative w-full aspect-[4/3] rounded-xl overflow-hidden border border-white/10 group">
+              <div className="absolute inset-0 bg-gradient-to-t from-bg-primary via-transparent to-transparent z-10 pointer-events-none" />
+              <Image 
+                src="/contact.jpg"
+                alt="Sampath Kumar"
+                fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
+                className="object-cover opacity-80 group-hover:scale-105 group-hover:opacity-100 transition-all duration-700"
+              />
             </div>
           </GlassCard>
         </motion.div>
@@ -145,6 +151,7 @@ export default function Contact() {
                     required
                     value={formData.email}
                     onChange={handleChange}
+                    suppressHydrationWarning
                     className="w-full bg-bg-primary/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-neon-cyan focus:ring-1 focus:ring-neon-cyan transition-all"
                     placeholder="john@example.com"
                   />

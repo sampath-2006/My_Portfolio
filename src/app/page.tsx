@@ -5,6 +5,7 @@ import About from "@/components/sections/About";
 import Skills from "@/components/sections/Skills";
 import Experience from "@/components/sections/Experience";
 import Projects from "@/components/sections/Projects";
+import Contests from "@/components/sections/Contests";
 import Achievements from "@/components/sections/Achievements";
 import GitHub from "@/components/sections/GitHub";
 import Certifications from "@/components/sections/Certifications";
@@ -18,9 +19,10 @@ export default function Home() {
       <Hero />
       <div className="relative z-10 bg-bg-primary/90 backdrop-blur-sm">
         <About />
-        <Skills />
         <Experience />
+        <Skills />
         <Projects />
+        <Contests />
         <Achievements />
         <GitHub />
         <Certifications />

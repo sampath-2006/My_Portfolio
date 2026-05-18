@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import Image from "next/image";
 import { ExternalLink, ChevronRight } from "lucide-react";
 import { FaGithub as Github } from "react-icons/fa";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -63,9 +64,18 @@ export default function Projects() {
                 glowColor={project.category === "ai-ml" ? "purple" : project.category === "full-stack" ? "cyan" : "magenta"}
                 className="h-full flex flex-col group p-0 overflow-hidden"
               >
-                {/* Image Placeholder */}
+                {/* Image or Placeholder */}
                 <div className="relative w-full h-48 overflow-hidden bg-bg-secondary border-b border-white/5">
-                  <div className="absolute inset-0 bg-gradient-to-t from-bg-primary to-transparent z-10" />
+                  {project.imageUrl && (
+                    <Image 
+                      src={project.imageUrl}
+                      alt={project.title}
+                      fill
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      className="object-cover opacity-80 group-hover:scale-110 group-hover:opacity-100 transition-all duration-700"
+                    />
+                  )}
+                  <div className="absolute inset-0 bg-gradient-to-t from-bg-primary to-transparent z-10 pointer-events-none" />
                   
                   {/* Abstract Background based on category */}
                   <div className={cn(

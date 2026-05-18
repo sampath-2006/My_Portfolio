@@ -67,7 +67,7 @@ export default function Hero() {
               </NeonButton>
             </a>
             
-            <a href="/resume.pdf" target="_blank" className="w-full sm:w-auto">
+            <a href="/cv_off_campus.pdf" target="_blank" className="w-full sm:w-auto">
               <NeonButton variant="outline" glowColor="cyan" size="lg" fullWidth>
                 Download Resume
                 <Download size={18} />
