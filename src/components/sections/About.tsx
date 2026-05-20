@@ -43,7 +43,7 @@ export default function About() {
           <GlassCard glowColor="purple" borderGlow className="h-full flex flex-col">
             <div className="relative w-full aspect-square mb-6 rounded-xl overflow-hidden group">
               <Image 
-                src="/profile.jpg" 
+                src="/contact.jpg" 
                 alt={PERSONAL_INFO.name}
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
